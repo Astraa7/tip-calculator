@@ -1,0 +1,73 @@
+/* Diferenciadores
+    Nombre de etiqueta <> : cambia todos los aspectos dentro de ese contenedor
+    Por ID # : Solo para elementos unicos
+    Por clase . : Apunta a los elementos que compartan la misma clase
+*/
+
+/* Espacios 
+    Padding: Agrega un espacio interno
+    Margin: Agrega un espacio exterior
+    Border_radius: Esquinas redondeadas
+*/
+
+/* Corrección para Chrome, Safari, Edge y Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Corrección para Firefox */
+input[type=number] {
+    -moz-appearance: none;
+    appearance: none;
+}
+
+body{
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.buttons_num{
+    padding: 10px;
+    margin: 5px;
+    background-color: rgb(43, 51, 51);
+    color: aliceblue;
+    border-radius: 20px;
+    border: none;
+}
+
+#calculate_num{
+    padding: 10px;
+    color: aliceblue;
+    background-color: green;
+    border-radius: 25px;
+    border: none;
+}
+
+/* Inputs */
+
+input{
+}
+
+#total{
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+#per_total{
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+.buttons-container{
+    display: flex;
+    justify-content: center;
+}

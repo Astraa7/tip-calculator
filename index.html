@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+    <!-- Se agregan todas las conexiones -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>When haces tus momos en la pagina</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+    </style>
+
+
+</head>
+<body>
+    <!-- Contenido principal -->
+    <header>
+        <h1>Tips</h1>
+    </header>
+    
+    <!-- type = definir si se necesita texto o numeros -->
+    <!-- placeholder = Texto dentro de la caja de texto -->
+    <!-- step = permite agregar decimales -->
+    
+    <input id="total" type="number" placeholder="Total bill" step="0.01">
+    <input id="per_total" type="number" placeholder="Enter personalized tip" step="0.01">
+
+    <!-- Class= Identificadores para estilos de css -->
+    <!-- ID = Identificador unico para una seccion -->
+    <!-- Value = Guarda el valor puesto para cada porcentaje -->
+    
+    <div class="buttons-container">
+        <button class="buttons_num" id="type_15" value="0.15">15%</button>
+        <button class="buttons_num" id="type_18" value="0.18">18%</button>
+        <button class="buttons_num" id="type_20" value="0.20">20%</button>
+    </div>
+    <button id="calculate_num">Calculate</button>
+    <div id="results_cont">
+        <p>Tip amount: <span id="tip_amount">0.00</span></p>
+        <p>Tip total: <span id="total_amount"></span></p>
+    </div>
+</body>
+<!-- Siempre despues del body para conectar scripts -->
+<script src="script.js"></script>
+</html>

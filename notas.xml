@@ -1,0 +1,31 @@
+<!-- El Diseño de la Página (Lo que ve el usuario)
+Tu página web debe tener una interfaz limpia (en inglés, ya que es para tu portafolio en EE. UU.) con los siguientes elementos:
+
+    Input de Entrada: Un campo para que el usuario escriba el total de la cuenta del restaurante (Bill Amount).
+    Botones de Selección: Tres botones con porcentajes fijos de propina: 15%, 18% y 20%.
+    Input Personalizado: Un campo extra por si el cliente quiere poner un porcentaje diferente (Custom Tip %).
+    Botón de Acción: Un botón que diga "Calculate".
+    Área de Resultados: Un espacio abajo donde se muestren dos datos:
+    Cuánto se va a pagar solo de propina.
+
+El Total General (Cuenta + Propina).
+
+
+
+🚨 Tus Dos Retos Técnicos (La Lógica Interna)
+Para que esto sea digno de un portafolio y demuestre que piensas como programador, tienes que resolver estos dos problemas con JavaScript:
+
+Reto 1: El conflicto de los porcentajes
+¿Qué pasa si el usuario hace clic en el botón de 20% pero también escribe 25 en el campo personalizado? Tu código debe ser inteligente: si el usuario escribe algo en el campo "Custom", los botones fijos deben desactivarse o borrarse para que no haya confusión en el cálculo.
+
+Reto 2: Validación "Anti-Errores" (Data Validation)
+La gente comete errores. Si un usuario intenta escribir letras en lugar de números, o pone un número negativo (como $-50), tu página no puede romperse ni mostrar un error feo como NaN (Not a Number). Tienes que programar una validación interna que detecte eso, le muestre un mensaje de alerta limpio al usuario que diga "Please enter a valid positive number" y detenga el cálculo hasta que se corrija.
+
+¿Cómo vas a trabajar esto? (Tu flujo de trabajo)
+Maquetado (HTML): Crea la estructura del texto y los botones.
+
+Estilo (CSS Puro): Dale forma de "cajas" (Box Model), colores y acomódalo en el centro de la pantalla.
+
+Funcionalidad (JavaScript): Agrégale la lógica para los cálculos y los retos que te puse.
+
+Subida (GitHub): Creas tu repositorio y subes los tres archivos (index.html, style.css, script.js). -->
